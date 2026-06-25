@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pikasso Presents</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Geist+Mono:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <a href="#home" class="nav-brand">Pikasso Presents</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="#work" class="nav-link">Work</a></li>
+      <li><a href="#collections" class="nav-link">Collections</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- MOBILE MENU OVERLAY -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#work" class="mobile-link">Work</a></li>
+      <li><a href="#collections" class="mobile-link">Collections</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HOME -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-slides">
+        <img src="assets/photos/street/photo-18.JPG" alt="" class="hero-slide active" />
+        <img src="assets/photos/street/photo-19.JPG" alt="" class="hero-slide" />
+        <img src="assets/photos/street/photo-20.JPG" alt="" class="hero-slide" />
+        <img src="assets/photos/street/photo-21.JPG" alt="" class="hero-slide" />
+        <img src="assets/photos/street/photo-23.JPG" alt="" class="hero-slide" />
+        <img src="assets/photos/street/photo-24.JPG" alt="" class="hero-slide" />
+      </div>
+      <div class="hero-vignette"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">— Est. 2024</p>
+      <h1 class="hero-headline">I find depth<br /><em>in shallow water</em></h1>
+      <p class="hero-sub">I've never seen the world the same as those around me.<br />The only way I can share with the world is through my lens.</p>
+      <a href="#work" class="hero-cta">View Selected Work</a>
+    </div>
+    <div class="hero-scroll-hint">↓</div>
+  </section>
+
+  <!-- SELECTED WORK -->
+  <section id="work" class="section work-section">
+    <div class="section-header">
+      <span class="section-label">Selected Work</span>
+      <h2 class="section-title">The Edit</h2>
+    </div>
+
+    <div class="work-grid">
+      <div class="work-item work-item--large reveal">
+        <div class="work-img-wrap">
+          <img src="assets/photos/street/photo-19.JPG" alt="Selected work 01" loading="lazy" />
+        </div>
+        <div class="work-meta">
+          <span class="work-num">01</span>
+          <span class="work-caption">Untitled, 2024</span>
+        </div>
+      </div>
+
+      <div class="work-item work-item--small reveal">
+        <div class="work-img-wrap">
+          <img src="assets/photos/culture/photo-01.JPG" alt="Selected work 02" loading="lazy" />
+        </div>
+        <div class="work-meta">
+          <span class="work-num">02</span>
+          <span class="work-caption">In Transit, 2024</span>
+        </div>
+      </div>
+
+      <div class="work-item work-item--small reveal">
+        <div class="work-img-wrap">
+          <img src="assets/photos/night life/photo-13.JPG" alt="Selected work 03" loading="lazy" />
+        </div>
+        <div class="work-meta">
+          <span class="work-num">03</span>
+          <span class="work-caption">Still Life No. 3, 2024</span>
+        </div>
+      </div>
+
+      <div class="work-item work-item--large reveal">
+        <div class="work-img-wrap">
+          <img src="assets/photos/movement/photo-05.JPG" alt="Selected work 04" loading="lazy" />
+        </div>
+        <div class="work-meta">
+          <span class="work-num">04</span>
+          <span class="work-caption">Golden Hour, 2024</span>
+        </div>
+      </div>
+
+      <div class="work-item work-item--full reveal">
+        <div class="work-img-wrap">
+          <img src="assets/photos/street/photo-20.JPG" alt="Selected work 05" loading="lazy" />
+        </div>
+        <div class="work-meta">
+          <span class="work-num">05</span>
+          <span class="work-caption">Passage, 2024</span>
+        </div>
+      </div>
+
+      <div class="work-item work-item--small reveal">
+        <div class="work-img-wrap">
+          <img src="assets/photos/culture/photo-02.JPG" alt="Selected work 06" loading="lazy" />
+        </div>
+        <div class="work-meta">
+          <span class="work-num">06</span>
+          <span class="work-caption">Refraction, 2024</span>
+        </div>
+      </div>
+
+      <div class="work-item work-item--small reveal">
+        <div class="work-img-wrap">
+          <img src="assets/photos/night life/photo-14.JPG" alt="Selected work 07" loading="lazy" />
+        </div>
+        <div class="work-meta">
+          <span class="work-num">07</span>
+          <span class="work-caption">After Hours, 2024</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS -->
+  <section id="collections" class="section collections-section">
+    <div class="section-header">
+      <span class="section-label">Collections</span>
+      <h2 class="section-title">The Archive</h2>
+    </div>
+
+    <div class="collections-grid">
+
+      <div class="collection-item reveal" data-collection="culture">
+        <div class="collection-img-wrap">
+          <img src="assets/photos/culture/photo-01.JPG" alt="Culture collection" loading="lazy" />
+          <div class="collection-inner-grid">
+            <img src="assets/photos/culture/photo-02.JPG" alt="" loading="lazy" />
+            <img src="assets/photos/culture/photo-03.JPG" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="collection-info">
+          <h3 class="collection-name">Culture</h3>
+          <p class="collection-count">4 photographs</p>
+        </div>
+      </div>
+
+      <div class="collection-item reveal" data-collection="street">
+        <div class="collection-img-wrap">
+          <img src="assets/photos/street/photo-18.JPG" alt="Street collection" loading="lazy" />
+          <div class="collection-inner-grid">
+            <img src="assets/photos/street/photo-19.JPG" alt="" loading="lazy" />
+            <img src="assets/photos/street/photo-20.JPG" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="collection-info">
+          <h3 class="collection-name">Street</h3>
+          <p class="collection-count">7 photographs</p>
+        </div>
+      </div>
+
+      <div class="collection-item reveal" data-collection="movement">
+        <div class="collection-img-wrap">
+          <img src="assets/photos/movement/photo-05.JPG" alt="Movement collection" loading="lazy" />
+          <div class="collection-inner-grid">
+            <img src="assets/photos/movement/photo-06.JPG" alt="" loading="lazy" />
+            <img src="assets/photos/movement/photo-07.JPG" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="collection-info">
+          <h3 class="collection-name">Movement</h3>
+          <p class="collection-count">8 photographs</p>
+        </div>
+      </div>
+
+      <div class="collection-item reveal" data-collection="nightlife">
+        <div class="collection-img-wrap">
+          <img src="assets/photos/night life/photo-13.JPG" alt="Nightlife collection" loading="lazy" />
+          <div class="collection-inner-grid">
+            <img src="assets/photos/night life/photo-14.JPG" alt="" loading="lazy" />
+            <img src="assets/photos/night life/photo-15.JPG" alt="" loading="lazy" />
+          </div>
+        </div>
+        <div class="collection-info">
+          <h3 class="collection-name">Nightlife</h3>
+          <p class="collection-count">5 photographs</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-modal="true" role="dialog">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous">‹</button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next">›</button>
+    <div class="lightbox-inner">
+      <img src="" alt="" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about" class="section about-section">
+    <div class="about-layout">
+      <div class="about-image-col reveal">
+        <img src="assets/photos/culture/photo-04.JPG" alt="Photographer" loading="lazy" />
+        <img src="assets/photos/movement/photo-08.JPG" alt="Behind the lens" loading="lazy" class="about-img-2" />
+      </div>
+      <div class="about-text-col reveal">
+        <span class="section-label">About</span>
+        <h2 class="section-title about-title">The eye<br /><em>behind the lens</em></h2>
+        <p class="about-body">
+          I am a photographer drawn to the unseen — the fleeting seconds between moments,
+          the light that exists only once. My work lives in the space between documentary
+          and fine art, where reality bends into something personal.
+        </p>
+        <p class="about-body">
+          Based everywhere and nowhere in particular. Available for editorial, cultural,
+          and personal projects that demand a perspective over a product.
+        </p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">4+</span>
+            <span class="stat-label">Years shooting</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">24</span>
+            <span class="stat-label">Published works</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">4</span>
+            <span class="stat-label">Collections</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="contact-bg">
+      <img src="assets/photos/night life/photo-17.JPG" alt="" loading="lazy" />
+      <div class="contact-overlay"></div>
+    </div>
+    <div class="contact-content reveal">
+      <span class="section-label">Contact</span>
+      <h2 class="contact-heading">Let's make<br /><em>something real</em></h2>
+      <p class="contact-sub">For commissions, editorial work, and collaborations.</p>
+      <a href="mailto:PikassoPresents@gmail.com" class="contact-email">PikassoPresents@gmail.com</a>
+      <div class="contact-form-wrap">
+        <div class="contact-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name" autocomplete="off" />
+        </div>
+        <div class="contact-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="your@email.com" autocomplete="off" />
+        </div>
+        <div class="contact-field">
+          <label for="message">Message</label>
+          <textarea id="message" rows="4" placeholder="Tell me about your project…"></textarea>
+        </div>
+        <button class="contact-submit" id="contactSubmit">Send Message</button>
+        <p class="contact-thanks" id="contactThanks">Thank you — I'll be in touch.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p class="footer-brand">Pikasso Presents</p>
+    <p class="footer-copy">© 2024. All images are original works.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
